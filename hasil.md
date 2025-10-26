@@ -1,0 +1,2 @@
+contract: 0x3fc6A6a670cc3220CbE42AEdC0742f5007cf8c9f
+alamat url: https://sepolia-blockscout.lisk.com/address/0x3fc6A6a670cc3220CbE42AEdC0742f5007cf8c9f?tab=contract
